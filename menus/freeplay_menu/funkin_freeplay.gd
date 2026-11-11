@@ -204,7 +204,7 @@ func load_song(i: int) -> void:
 
 	if not is_instance_valid(meta):
 		meta = SongMetadata.new()
-		meta.display_name = song_name.to_pascal_case()
+		meta.display_name = song_name.capitalize()
 
 	if not is_instance_valid(meta.icon):
 		meta.icon = HealthIcon.new()
