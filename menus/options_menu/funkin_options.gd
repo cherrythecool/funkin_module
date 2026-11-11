@@ -17,6 +17,10 @@ var lerped_vertical_scroll: float = 0.0
 
 
 func _ready() -> void:
+	if not SceneManager._return_scene_path.is_empty():
+		target_scene = SceneManager._return_scene_path
+		SceneManager._return_scene_path = ""
+
 	MenuSounds.music.stream = load("uid://ddoyqrhrcjw1j")
 	MenuSounds.music.play()
 

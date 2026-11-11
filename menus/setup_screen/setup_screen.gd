@@ -24,7 +24,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			&"yes":
 				SceneManager.transition_to_file("uid://3daku38i1a50")
 				SceneManager.scene_changed.connect(func() -> void:
-					SceneManager.current_scene.target_scene = "uid://cxk008iuw4n7u"
+					SceneManager._return_scene_path = "uid://cxk008iuw4n7u"
 				, CONNECT_ONE_SHOT)
 			&"no":
 				SceneManager.transition_to_file("uid://cxk008iuw4n7u")
