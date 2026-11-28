@@ -98,6 +98,7 @@ func _unhandled_input(event: InputEvent) -> void:
 				await get_tree().create_timer(1.0, false).timeout
 
 			Game.load_settings[&"exit_scene_path"] = get_tree().current_scene.scene_file_path
+			Game.load_settings[&"chart_keep"] = false
 			SceneManager.transition_to_file(
 				SongLoader.get_scene_path(
 					Game.load_settings[&"song_name"],

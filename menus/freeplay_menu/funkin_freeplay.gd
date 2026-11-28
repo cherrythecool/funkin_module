@@ -186,6 +186,7 @@ func select_song() -> void:
 	Game.load_settings[&"mode_name"] = "Freeplay"
 	Game.load_settings[&"exit_scene_path"] = get_tree().current_scene.scene_file_path
 	Game.load_settings[&"playlist"].clear()
+	Game.load_settings[&"chart_keep"] = false
 	SceneManager.transition_to_file(SongLoader.get_scene_path(current_song, songs_folder))
 
 
