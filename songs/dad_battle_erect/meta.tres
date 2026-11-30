@@ -6,3 +6,4 @@
 script = ExtResource("2_341oq")
 display_name = &"Dad Battle"
 mix = &"Erect"
+difficulties = ["erect", "nightmare"]

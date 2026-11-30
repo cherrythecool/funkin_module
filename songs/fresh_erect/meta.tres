@@ -6,3 +6,4 @@
 script = ExtResource("2_iciq6")
 display_name = &"Fresh"
 mix = &"Erect"
+difficulties = ["erect", "nightmare"]

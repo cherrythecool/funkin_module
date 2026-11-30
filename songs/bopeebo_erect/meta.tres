@@ -6,3 +6,4 @@
 script = ExtResource("2_bcala")
 display_name = &"Bopeebo"
 mix = &"Erect"
+difficulties = ["erect", "nightmare"]
