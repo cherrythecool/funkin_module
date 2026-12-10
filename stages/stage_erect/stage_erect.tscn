@@ -13,7 +13,6 @@
 [ext_resource type="Texture2D" uid="uid://ehms2fgkxe3x" path="res://mods/funkin/stages/stage_erect/light_red.png" id="10_m8qgs"]
 [ext_resource type="Texture2D" uid="uid://bidx1tkuqgdgg" path="res://mods/funkin/stages/stage_erect/light_above.png" id="11_i0awy"]
 
-
 [node name="StageErect" type="Node2D" unique_id=1588154130 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
 script = ExtResource("1_iarc1")
 default_zoom = 0.85
