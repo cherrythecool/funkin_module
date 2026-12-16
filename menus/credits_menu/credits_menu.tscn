@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://dotr62vbo74yj" path="res://mods/funkin/menus/credits_menu/contributors/kittysleeper.png" id="10_svqsb"]
 [ext_resource type="Texture2D" uid="uid://ddbakd725242s" path="res://mods/funkin/menus/credits_menu/contributors/luscious77_github.jpeg" id="11_tnsff"]
 [ext_resource type="Texture2D" uid="uid://mbrycpsvucoa" path="res://mods/funkin/menus/credits_menu/contributors/fazzoc.png" id="12_tnsff"]
+[ext_resource type="Texture2D" uid="uid://b4wpassiu041k" path="res://mods/funkin/menus/credits_menu/contributors/funkin_crew.png" id="13_0h12u"]
 [ext_resource type="Script" uid="uid://bk4kpu0r530gd" path="res://mods/funkin/menus/credits_menu/contributors/swordcube.gd" id="13_aave4"]
 [ext_resource type="AudioStream" uid="uid://cdx006xagoh7x" path="res://mods/funkin/styles/pico_mix/pause_menu.ogg" id="13_b34ng"]
 [ext_resource type="Texture2D" uid="uid://cdtbh4yrt24tn" path="res://mods/funkin/menus/credits_menu/contributors/sword.png" id="14_71dcr"]
@@ -183,6 +184,7 @@ position = Vector2(-480, 1729.5)
 script = ExtResource("4_wywfy")
 link = "https://github.com/FunkinCrew"
 role = "Made the Original Game"
+texture = ExtResource("13_0h12u")
 target_y = 9
 use_x = false
 offset = Vector2(-480, 0)
