@@ -67,7 +67,7 @@ presents", "", "made with", "made with
 godot", "", "!random", "!keep", "!randomall", "", "Funkin'", "Funkin'
 Godot", "Funkin'
 Godot
-Framework", ""]
+:D", ""]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -380,7 +380,7 @@ _data = {
 
 [node name="TitleScreen" type="Node2D" unique_id=610167585 node_paths=PackedStringArray("post_intro", "girlfriend_animation", "logo_sprite", "enter_animation", "flash", "intro_sequence", "intro_animation", "intro_alphabet")]
 script = ExtResource("1_0m8ln")
-randomized_lines = Array[String](["rate five--pls no blam", "women are real--this is official", "better than geometry dash--fight me robtop", "this is a god damn prototype--we workin on it okay", "newgrounds--forever", "refined taste in music--if i say so myself", "good bye--my penis", "fashionably late--but here it is", "yooooooooooo--yooooooooo", "pico funny--pico funny", "updates each friday--on time every time", "cussing--we have it", "pico says--trans rights", "parental advisory--explicit content", "to enable pen pressure--disable windows ink", "godot--or something", "gabriel--ultrakill", "a release?--what's that?", "listen to--femtanyl", "sub to--technoblade", "i'm so--vslicey", "#include <stdio.h>----int main(void) {--    puts(\"Hello world!\")--} // c program in fnf text", "cd--44.1khz--everyday", "opinionated--funkin' distro", "how to--exit vim?-- -- --:q! ?", "gdscript is--my life", "welcome to--the rewrite", "funkin module--more like--fuckin' uhm", "what the--fuck godot???"])
+randomized_lines = Array[String](["rate five--pls no blam", "women are real--this is official", "better than geometry dash--fight me robtop", "this is a god damn prototype--we workin on it okay", "newgrounds--forever", "refined taste in music--if i say so myself", "good bye--my penis", "fashionably late--but here it is", "yooooooooooo--yooooooooo", "pico funny--pico funny", "updates each friday--on time every time", "cussing--we have it", "pico says--trans rights", "parental advisory--explicit content", "to enable pen pressure--disable windows ink", "godot--or something", "gabriel--ultrakill", "a release?--what's that?", "listen to--femtanyl", "sub to--technoblade", "i'm so--vslicey", "#include <stdio.h>----int main(void) {--    puts(\"Hello world!\")--} // c program in fnf text", "cd--44.1khz--everyday", "opinionated--funkin' distro", "how to--exit vim?-- -- --:q! ?", "gdscript is--my life", "welcome to--the rewrite", "funkin module--more like--fuckin' uhm", "what the--fuck godot???", "week 8--never coming out"])
 hue_shift_material = ExtResource("2_grdy1")
 post_intro = NodePath("AfterIntro")
 girlfriend_animation = NodePath("AfterIntro/GF/AnimationPlayer")

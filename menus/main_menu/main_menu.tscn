@@ -6,10 +6,11 @@
 [ext_resource type="Script" uid="uid://xx5djqhvae85" path="res://mods/funkin/menus/main_menu/button_scene.gd" id="4_4uv5u"]
 [ext_resource type="SpriteFrames" uid="uid://f3lhnid62rym" path="res://mods/funkin/menus/main_menu/buttons.res" id="4_c5hes"]
 [ext_resource type="FontFile" uid="uid://bwdbpvqa8g3me" path="res://engine/common/fonts/vcr_osd_mono.ttf" id="4_pi00p"]
-[ext_resource type="Script" uid="uid://dk4levnj7ihug" path="res://mods/funkin/menus/main_menu/transgender_flag.gd" id="5_jicku"]
+[ext_resource type="Script" uid="uid://dk4levnj7ihug" path="res://engine/common/transgender_flag.gd" id="5_jicku"]
 [ext_resource type="Script" uid="uid://c1hs6aw4yq5p" path="res://mods/funkin/menus/main_menu/button_freeplay.gd" id="7_1hnlc"]
 [ext_resource type="Script" uid="uid://noifnyfrrm6n" path="res://mods/funkin/menus/main_menu/version_label.gd" id="7_bsukk"]
 [ext_resource type="Texture2D" uid="uid://b3ac3wi373b11" path="res://transgender_flag.svg" id="9_hjvrp"]
+
 
 [sub_resource type="Animation" id="Animation_58e2s"]
 length = 0.001
