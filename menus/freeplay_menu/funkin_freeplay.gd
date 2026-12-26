@@ -52,20 +52,17 @@ signal song_changed(index: int)
 signal difficulty_changed(difficulty: StringName)
 
 
-func _enter_tree() -> void:
-	if is_instance_valid(TouchControls):
-		touch_control_button = load("uid://bq3qna7dswhop").instantiate()
-		TouchControls.menus.add_child(touch_control_button)
-
-
 func _exit_tree() -> void:
 	if touch_control_button:
 		touch_control_button.queue_free()
 
 
 func _ready() -> void:
-	if get_tree().current_scene == self:
-		MainMenu.freeplay_scene = scene_file_path
+	if is_instance_valid(TouchControls):
+		touch_control_button = load("uid://bq3qna7dswhop").instantiate()
+		TouchControls.menus.add_child.call_deferred(touch_control_button)
+
+	set_freeplay_scene.call_deferred()
 
 	randomize()
 	assert(not list.is_empty(), "You need a list to have freeplay work correctly.")
@@ -86,11 +83,14 @@ func _ready() -> void:
 		node.position = node.get_target_position()
 
 	target_background_color = song_nodes[index].meta.icon.color
-	background.modulate = target_background_color
+
+	if background:
+		background.modulate = target_background_color
 
 
 func _process(delta: float) -> void:
-	background.modulate = background.modulate.lerp(target_background_color, delta * 5.0)
+	if background:
+		background.modulate = background.modulate.lerp(target_background_color, delta * 5.0)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -218,10 +218,15 @@ func load_song(i: int) -> void:
 	song_nodes.push_back(node)
 	songs_parent.add_child(node)
 
-	var icon := HealthIcon.create_sprite(meta.icon)
 	# 37.5 = 150.0 * 0.25
+	var icon := HealthIcon.create_sprite(meta.icon)
 	icon.position = Vector2(node.size.x + 75.0, 37.5)
 	node.add_child(icon)
+
+
+func set_freeplay_scene() -> void:
+	if get_tree().current_scene == self:
+		MainMenu.freeplay_scene = scene_file_path
 
 
 func _load_tracks() -> void:
