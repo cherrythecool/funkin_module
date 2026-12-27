@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://3n2aou2bthat" path="res://engine/gameplay/notes/strumline_manager.gd" id="2_vt4am"]
 [ext_resource type="PackedScene" uid="uid://br57cux32f3cx" path="res://engine/gameplay/notes/strumline_2d/4k_strumline.tscn" id="3_8reda"]
 
+
 [node name="Offset" type="Node2D" unique_id=2094019831 node_paths=PackedStringArray("manager", "renderer")]
 script = ExtResource("1_508hw")
 manager = NodePath("Strumline")
